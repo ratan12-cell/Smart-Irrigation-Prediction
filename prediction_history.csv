@@ -1,0 +1,4 @@
+Crop,DAP,Growth_Stage,Temperature,Humidity,Soil_Moisture,Rainfall,Prediction,Timestamp
+Groundnut,30,Flowering,25,60,40,5,no,2026-12-01 22:06:42
+Groundnut,30,Flowering,25,60,40,5,no,2026-12-01 22:06:47
+Ragi,30,Flowering,25,60,40,5,yes,2026-12-01 22:13:21
